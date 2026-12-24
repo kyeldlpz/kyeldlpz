@@ -81,20 +81,7 @@
 
 ---
 
-## `03` · Selected Work
-
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| **Sophos Gateway Downtime Auto Logger** | Polls Lark alert history every 15s, correlates ISP Down/Up events, and writes structured downtime records to Lark Base with SQLite checkpoints & outbox dedup. | `Python` `Lark API` `SQLite` |
-| **Employee ID Automation** | Started as an n8n workflow, then built into a Vercel-hosted prototype with QR code generation and ByteDance image regeneration APIs. | `n8n` `Vercel` `REST APIs` |
-| **Serverless PDF Processing** | Event-driven AWS pipeline with S3 triggers, Lambda compression, DynamoDB job tracking, and CloudWatch/SNS failure alerts. | `AWS S3` `Lambda` `DynamoDB` |
-| **Commercial Building Network Design** | Three-tier LAN for a five-storey building (81 devices) with HSRP redundancy, OSPF routing, VLANs, and ACL segmentation. | `HSRP` `OSPF` `VLANs` `ACLs` |
-| **CAIretaker** | Team edge AI fall-risk monitoring prototype combining YOLOv8 pose estimation and CNN/LSTM models on Raspberry Pi 5 + Hailo AI. | `YOLOv8` `CNN/LSTM` `RPi 5` |
-| **Mission ImMORSEable** | Bidirectional ESP32/LoRa Morse-code prototype in Arduino C++ with LCD/buzzer feedback and Wi-Fi/HTTP monitoring. | `ESP32` `LoRa` `Arduino C++` |
-
----
-
-## `04` · GitHub Activity
+## `03` · GitHub Activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=kyeldlpz&show_icons=true&hide_border=false&bg_color=E4F0D0&title_color=1F4D2E&text_color=0B2416&icon_color=4C8C4A&border_color=0B2416&border_radius=4" alt="kyeldlpz GitHub Stats" />
