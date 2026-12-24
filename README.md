@@ -14,10 +14,6 @@
       <img src="https://img.shields.io/badge/Portfolio_Repo-4C8C4A?style=for-the-badge&logo=github&logoColor=0B2416" alt="Portfolio" />
     </a>
   </p>
-
-  <p>
-    <sub><em>Practical web apps, reliable automations, and clean API integrations — built with checkpoints, tests, and docs so nothing breaks after restarts.</em></sub>
-  </p>
 </div>
 
 ---
@@ -92,5 +88,4 @@
 
 <div align="center">
   <p><sub><strong>Metro Manila, Philippines (UTC+8)</strong> · Open to collaborations &amp; engineering roles</sub></p>
-  <p><sub>ᜋᜊᜓᜑᜌ᜔ · Thanks for stopping by.</sub></p>
 </div>
