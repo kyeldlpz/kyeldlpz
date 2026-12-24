@@ -1,57 +1,109 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Kzyrell Dela Paz</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>Secret</em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kyeldlpz"><img src="https://www.gitskins.com/api/section/stats?username=kyeldlpz&theme=github-dark&mode=dark" alt="kyeldlpz's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=kyeldlpz&theme=nightowl&hide_border=true&cache_seconds=86400" alt="kyeldlpz's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=kyeldlpz&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=kyeldlpz&theme=github-dark&mode=dark" alt="Kzyrell Dela Paz's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kyeldlpz&theme=github-dark&mode=dark" alt="kyeldlpz's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=kyeldlpz&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kyeldlpz&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=kyeldlpz&theme=github-dark&mode=dark" />
-</picture>
-
 <div align="center">
-  <!---->
+  <img src="./banner.svg" alt="Kzyrell A. Dela Paz — Software Developer" width="100%" />
+
+  <br />
+
+  <p>
+    <a href="https://www.linkedin.com/in/kzyrell-dela-paz-b04395351/">
+      <img src="https://img.shields.io/badge/LinkedIn-0B2416?style=for-the-badge&logo=linkedin&logoColor=A3C585" alt="LinkedIn" />
+    </a>
+    <a href="mailto:kzyrellyan@gmail.com">
+      <img src="https://img.shields.io/badge/Email-1F4D2E?style=for-the-badge&logo=gmail&logoColor=E4F0D0" alt="Email" />
+    </a>
+    <a href="https://github.com/kyeldlpz/kzyrell-portfolio">
+      <img src="https://img.shields.io/badge/Portfolio_Repo-4C8C4A?style=for-the-badge&logo=github&logoColor=0B2416" alt="Portfolio" />
+    </a>
+  </p>
+
+  <p>
+    <sub><em>Practical web apps, reliable automations, and clean API integrations — built with checkpoints, tests, and docs so nothing breaks after restarts.</em></sub>
+  </p>
 </div>
 
-<p align="center"><sub>Kzyrell Dela Paz · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kyeldlpz">GitSkins</a></sub></p>
+---
+
+## `01` · At a Glance
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Current Role</strong><br />
+      Web Developer at <strong>S.P. Madrid &amp; Associates</strong> (2026 – Present)<br />
+      <sub>Previously AI Prompt Engineering Intern (2026)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Education</strong><br />
+      <strong>BS Computer Engineering, Cum Laude</strong> (2026)<br />
+      <sub>Pamantasan ng Lungsod ng Maynila · Consistent Dean's Lister</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Core Focus</strong><br />
+      Internal web apps, workflow automation, webhook &amp; REST API integrations, and resilient data pipelines.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Training &amp; Affiliations</strong><br />
+      AWS Cloud Practitioner Essentials · AWS Educate (Cloud 101 &amp; Gen AI)<br />
+      <sub>AWS Cloud Club – Haribon: Cloud &amp; Infrastructure Associate</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## `02` · Tech Stack
+
+**Development**
+
+![Python](https://img.shields.io/badge/Python-1F4D2E?style=for-the-badge&logo=python&logoColor=E4F0D0)
+![TypeScript](https://img.shields.io/badge/TypeScript-1F4D2E?style=for-the-badge&logo=typescript&logoColor=E4F0D0)
+![JavaScript](https://img.shields.io/badge/JavaScript-1F4D2E?style=for-the-badge&logo=javascript&logoColor=A3C585)
+![React](https://img.shields.io/badge/React-0B2416?style=for-the-badge&logo=react&logoColor=A3C585)
+![Next.js](https://img.shields.io/badge/Next.js-0B2416?style=for-the-badge&logo=nextdotjs&logoColor=E4F0D0)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4C8C4A?style=for-the-badge&logo=tailwindcss&logoColor=0B2416)
+
+**Automation & Data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F4D2E?style=for-the-badge&logo=postgresql&logoColor=E4F0D0)
+![Supabase](https://img.shields.io/badge/Supabase-1F4D2E?style=for-the-badge&logo=supabase&logoColor=A3C585)
+![SQLite](https://img.shields.io/badge/SQLite-0B2416?style=for-the-badge&logo=sqlite&logoColor=E4F0D0)
+![REST APIs](https://img.shields.io/badge/REST_APIs-4C8C4A?style=for-the-badge&logo=fastapi&logoColor=0B2416)
+![n8n](https://img.shields.io/badge/n8n-0B2416?style=for-the-badge&logo=n8n&logoColor=A3C585)
+
+**Tools & Cloud**
+
+![Git](https://img.shields.io/badge/Git-1F4D2E?style=for-the-badge&logo=git&logoColor=E4F0D0)
+![Docker](https://img.shields.io/badge/Docker-0B2416?style=for-the-badge&logo=docker&logoColor=A3C585)
+![Vercel](https://img.shields.io/badge/Vercel-0B2416?style=for-the-badge&logo=vercel&logoColor=E4F0D0)
+![Vitest](https://img.shields.io/badge/Vitest-4C8C4A?style=for-the-badge&logo=vitest&logoColor=0B2416)
+![AWS](https://img.shields.io/badge/AWS-1F4D2E?style=for-the-badge&logo=amazonwebservices&logoColor=E4F0D0)
+
+---
+
+## `03` · Selected Work
+
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **Sophos Gateway Downtime Auto Logger** | Polls Lark alert history every 15s, correlates ISP Down/Up events, and writes structured downtime records to Lark Base with SQLite checkpoints & outbox dedup. | `Python` `Lark API` `SQLite` |
+| **Employee ID Automation** | Started as an n8n workflow, then built into a Vercel-hosted prototype with QR code generation and ByteDance image regeneration APIs. | `n8n` `Vercel` `REST APIs` |
+| **Serverless PDF Processing** | Event-driven AWS pipeline with S3 triggers, Lambda compression, DynamoDB job tracking, and CloudWatch/SNS failure alerts. | `AWS S3` `Lambda` `DynamoDB` |
+| **Commercial Building Network Design** | Three-tier LAN for a five-storey building (81 devices) with HSRP redundancy, OSPF routing, VLANs, and ACL segmentation. | `HSRP` `OSPF` `VLANs` `ACLs` |
+| **CAIretaker** | Team edge AI fall-risk monitoring prototype combining YOLOv8 pose estimation and CNN/LSTM models on Raspberry Pi 5 + Hailo AI. | `YOLOv8` `CNN/LSTM` `RPi 5` |
+| **Mission ImMORSEable** | Bidirectional ESP32/LoRa Morse-code prototype in Arduino C++ with LCD/buzzer feedback and Wi-Fi/HTTP monitoring. | `ESP32` `LoRa` `Arduino C++` |
+
+---
+
+## `04` · GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kyeldlpz&show_icons=true&hide_border=false&bg_color=E4F0D0&title_color=1F4D2E&text_color=0B2416&icon_color=4C8C4A&border_color=0B2416&border_radius=4" alt="kyeldlpz GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=kyeldlpz&hide_border=false&background=E4F0D0&border=0B2416&stroke=1F4D2E&ring=4C8C4A&fire=1F4D2E&currStreakNum=0B2416&sideNums=0B2416&currStreakLabel=1F4D2E&sideLabels=36593C&dates=36593C" alt="kyeldlpz GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <p><sub><strong>Metro Manila, Philippines (UTC+8)</strong> · Open to collaborations &amp; engineering roles</sub></p>
+  <p><sub>ᜋᜊᜓᜑᜌ᜔ · Thanks for stopping by.</sub></p>
+</div>

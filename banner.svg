@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Kzyrell Dela Paz — Software Developer">
+  <defs>
+    <pattern id="halftone" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="1.5" fill="#1F4D2E" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Mint paper base -->
+  <rect width="1200" height="320" fill="#E4F0D0" />
+  <rect width="1200" height="320" fill="url(#halftone)" />
+
+  <!-- Subtle topographic lines on right side -->
+  <g fill="none" stroke="#1F4D2E" stroke-opacity="0.14" stroke-width="2">
+    <path d="M740 340 C860 220, 990 300, 1220 150" />
+    <path d="M780 340 C900 180, 1040 260, 1220 90" />
+    <path d="M840 340 C960 130, 1100 200, 1220 30" />
+  </g>
+
+  <!-- Outer comic frame -->
+  <rect x="18" y="18" width="1164" height="284" fill="none" stroke="#0B2416" stroke-width="5" />
+  <rect x="28" y="28" width="1144" height="264" fill="none" stroke="#1F4D2E" stroke-width="2" />
+
+  <!-- Top skewed issue badge -->
+  <g transform="translate(64, 54)">
+    <polygon points="8,0 240,0 232,30 0,30" fill="#0B2416" transform="translate(4,4)" />
+    <polygon points="8,0 240,0 232,30 0,30" fill="#A3C585" stroke="#0B2416" stroke-width="3" />
+    <text x="120" y="20" text-anchor="middle" fill="#0B2416" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.4">ISSUE #01 · VOL. 2026</text>
+  </g>
+
+  <!-- Right PH badge -->
+  <g transform="translate(918, 54)">
+    <polygon points="8,0 218,0 210,30 0,30" fill="#0B2416" transform="translate(4,4)" />
+    <polygon points="8,0 218,0 210,30 0,30" fill="#1F4D2E" stroke="#0B2416" stroke-width="3" />
+    <text x="109" y="20" text-anchor="middle" fill="#E4F0D0" font-family="monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">METRO MANILA, PH</text>
+  </g>
+
+  <!-- Main Name -->
+  <text x="64" y="176" fill="#0B2416" font-family="Impact, Arial Narrow, sans-serif" font-size="78" letter-spacing="2">KZYRELL A. DELA PAZ</text>
+  <text x="60" y="172" fill="#1F4D2E" font-family="Impact, Arial Narrow, sans-serif" font-size="78" letter-spacing="2">KZYRELL A. DELA PAZ</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="218" fill="#0B2416" font-family="monospace" font-size="20" font-weight="700" letter-spacing="0.8">Software Developer  ·  Web Applications, Automation &amp; API Integrations</text>
+
+  <!-- Accent divider + bottom metadata -->
+  <line x1="64" y1="246" x2="1136" y2="246" stroke="#0B2416" stroke-width="2.5" stroke-dasharray="8 6" />
+  <text x="64" y="272" fill="#36593C" font-family="monospace" font-size="13.5" font-weight="700">BS Computer Engineering, Cum Laude (PLM · 2026)  ·  S.P. Madrid &amp; Associates</text>
+  <text x="1136" y="272" text-anchor="end" fill="#1F4D2E" font-family="monospace" font-size="13.5" font-weight="700">github.com/kyeldlpz</text>
+
+  <!-- Minimal 8-ray Philippine sun crest on right -->
+  <g transform="translate(1055, 160)" stroke="#4C8C4A" stroke-width="3.5" stroke-linecap="round">
+    <circle cx="0" cy="0" r="14" fill="#A3C585" stroke="#0B2416" stroke-width="3" />
+    <line x1="0" y1="-22" x2="0" y2="-38" />
+    <line x1="0" y1="22" x2="0" y2="38" />
+    <line x1="-22" y1="0" x2="-38" y2="0" />
+    <line x1="22" y1="0" x2="38" y2="0" />
+    <line x1="-16" y1="-16" x2="-27" y2="-27" />
+    <line x1="16" y1="-16" x2="27" y2="-27" />
+    <line x1="-16" y1="16" x2="-27" y2="27" />
+    <line x1="16" y1="16" x2="27" y2="27" />
+  </g>
+</svg>
