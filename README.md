@@ -80,7 +80,7 @@
 ## `03` · GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kyeldlpz&show_icons=true&hide_border=false&bg_color=E4F0D0&title_color=1F4D2E&text_color=0B2416&icon_color=4C8C4A&border_color=0B2416&border_radius=4" alt="kyeldlpz GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=kyeldlpz&show_icons=true&hide_border=false&bg_color=E4F0D0&title_color=1F4D2E&text_color=0B2416&icon_color=4C8C4A&border_color=0B2416&border_radius=4" alt="kyeldlpz GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=kyeldlpz&hide_border=false&background=E4F0D0&border=0B2416&stroke=1F4D2E&ring=4C8C4A&fire=1F4D2E&currStreakNum=0B2416&sideNums=0B2416&currStreakLabel=1F4D2E&sideLabels=36593C&dates=36593C" alt="kyeldlpz GitHub Streak" />
 </div>
 
