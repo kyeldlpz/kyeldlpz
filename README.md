@@ -73,6 +73,7 @@
 ![Docker](https://img.shields.io/badge/Docker-0B2416?style=for-the-badge&logo=docker&logoColor=A3C585)
 ![Vercel](https://img.shields.io/badge/Vercel-0B2416?style=for-the-badge&logo=vercel&logoColor=E4F0D0)
 ![Vitest](https://img.shields.io/badge/Vitest-4C8C4A?style=for-the-badge&logo=vitest&logoColor=0B2416)
+![Google Colab](https://img.shields.io/badge/Google_Colab-4C8C4A?style=for-the-badge&logo=googlecolab&logoColor=0B2416)
 ![AWS](https://img.shields.io/badge/AWS-1F4D2E?style=for-the-badge&logo=amazonwebservices&logoColor=E4F0D0)
 
 ---
